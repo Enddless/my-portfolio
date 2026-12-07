@@ -1,6 +1,6 @@
 import type { IconName } from '@/shared/ui/Icon';
 
-export type ContactId = 'email' | 'phone' | 'telegram';
+export type ContactId = 'email' | 'github' | 'phone' | 'telegram';
 
 export interface Contact {
   id: ContactId;

@@ -12,7 +12,7 @@
     @include fluid-text(16, 14);
 
     padding: 10px 20px;
-    border: 1px solid color-mix(in srgb, var(--cl-accent) 40%, transparent);
+    // border: 1px solid color-mix(in srgb, var(--cl-accent) 40%, transparent);
     border-radius: var(--radius-pill);
     background-color: color-mix(in srgb, var(--cl-accent) 8%, transparent);
     color: var(--cl-card-text);

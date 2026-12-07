@@ -2,40 +2,83 @@
 @import '../../../shared/styles/media';
 
 .footer {
-  position: relative;
   background: var(--cl-accent-deep);
+  position: relative;
+  overflow: hidden;
 
-  @include mobile {
-    margin-top: 40px;
-    padding-right: 0;
+  &__line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in srgb, var(--cl-accent) 50%, transparent),
+      transparent
+    );
+    pointer-events: none;
+    z-index: 1;
   }
 
   &__inner {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-    column-gap: 30px;
+    column-gap: 40px;
     min-height: 100px;
     padding-block: 25px;
+    z-index: 2;
 
     @include tablet {
       flex-direction: column;
-      justify-content: center;
-      row-gap: 15px;
+      align-items: center;
+      row-gap: 20px;
     }
   }
 
-  &__logo {
-    @include square(var(--logo-size));
-
+  &__brand {
+    display: flex;
+    align-items: center;
     flex-shrink: 0;
-    color: var(--cl-button-text);
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    color: var(--cl-body-text);
+    transition: transform var(--transition-duration) ease;
+  }
+
+  &__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 8px;
+    text-align: center;
   }
 
   &__copyright {
     @include fluid-text(16, 13);
-
     color: var(--cl-footer-text);
-    text-align: center;
+    margin: 0;
+
+    transition: opacity var(--transition-duration) ease;
+  }
+
+  &__signature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 8px;
+    color: var(--cl-footer-text);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  &__heart {
+    color: var(--cl-body-text);
   }
 }

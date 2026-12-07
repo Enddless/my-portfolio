@@ -24,6 +24,21 @@
     @include mobile {
       grid-template-columns: 1fr;
     }
+
+    &--animated {
+      &__card {
+        opacity: 0;
+        translate: 0 20px;
+        transition:
+          opacity var(--transition-duration) ease,
+          translate var(--transition-duration) ease;
+      }
+
+      &__card--visible {
+        opacity: 1;
+        translate: 0 0;
+      }
+    }
   }
 
   &__card {
@@ -73,5 +88,13 @@
     margin-top: 30px;
     color: var(--cl-card-text);
     line-height: 1.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .advantages__list--animated .advantages__card {
+    opacity: 1;
+    translate: 0 0;
+    transition: none;
   }
 }

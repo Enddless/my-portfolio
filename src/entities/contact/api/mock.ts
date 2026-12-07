@@ -20,6 +20,15 @@ export const contactsMock: Contact[] = [
     external: true
   },
   {
+    id: 'github',
+    label: 'GitHub',
+    value: 'github.com/Enddless',
+    href: 'https://github.com/Enddless/',
+    icon: 'github',
+    ariaLabel: 'Перейти на GitHub Enddless',
+    external: true
+  },
+  {
     id: 'email',
     label: 'Почта',
     value: 'ivdiana14500@gmail.com',
@@ -29,3 +38,4 @@ export const contactsMock: Contact[] = [
     external: false
   }
 ];
+

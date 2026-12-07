@@ -9,8 +9,8 @@ export const projectsMock: Project[] = [
     name: 'Emsow',
     description:
       'Фронтенд-разработка и интеграция: верстка продуктовых страниц, хелп-центра, внедрение форм обратной связи, антиспама, кастомных скриптов и слайдеров, интеграция в действующий сайт на CMS WordPress',
-    preview: 'emsow-11zon-1200.webp',
-    previewSmall: 'emsow-11zon-600.webp',
+    preview: 'emsow-1200.webp',
+    previewSmall: 'emsow-600.webp',
     role: 'Frontend dev',
     stack: 'HTML, SCSS, JAVASCRIPT, PHP, SWIPER JS, CMS WORDPRESS',
     type: 'commerce project',
@@ -24,8 +24,8 @@ export const projectsMock: Project[] = [
     name: 'Emsow Teleradiology',
     description:
       'Разработка B2B-лендинга под ключ для сайта радиологии: от дизайн-макета в Figma до адаптивной верстки и интеграции с CMS WordPress',
-    preview: 'teleradiology-11zon-1200.webp',
-    previewSmall: 'teleradiology-11zon-600.webp',
+    preview: 'teleradiology-1200.webp',
+    previewSmall: 'teleradiology-600.webp',
     role: 'Design, Frontend & Account Management',
     stack: 'HTML, SCSS, JAVASCRIPT, PHP, CMS WORDPRESS',
     type: 'commerce project',
@@ -39,8 +39,8 @@ export const projectsMock: Project[] = [
     name: 'Emsow Radiology',
     description:
       'Разработка B2B-лендинга под ключ для сайта лучевой диагностики: от дизайн-макета в Figma до адаптивной верстки и интеграции с CMS WordPress',
-    preview: 'radiology-emsow-min-11zon-1200.webp',
-    previewSmall: 'radiology-emsow-min-11zon-600.webp',
+    preview: 'radiology-1200.webp',
+    previewSmall: 'radiology-600.webp',
     role: 'Design, Frontend & Account Management',
     stack: 'HTML, SCSS, JAVASCRIPT, PHP, CMS WORDPRESS',
     type: 'commerce project',
@@ -54,8 +54,8 @@ export const projectsMock: Project[] = [
     name: 'Emsow Billing',
     description:
       'Разработка B2B-лендинга под ключ платежного сервиса медкомпании: от концепта в Figma до адаптивной вёрстки страниц и интеграции с CMS WordPress',
-    preview: 'billing-emsow-min-11zon-1200.webp',
-    previewSmall: 'billing-emsow-min-11zon-600.webp',
+    preview: 'billing-1200.webp',
+    previewSmall: 'billing-600.webp',
     role: 'Design, Frontend & Account Management',
     stack: 'HTML, SCSS, JAVASCRIPT, PHP, CMS WORDPRESS',
     type: 'commerce project',
@@ -69,11 +69,183 @@ export const projectsMock: Project[] = [
     name: 'Emsow interfaces',
     description:
       'Комплексный редизайн и обновление UI на Angular: от дизайн-системы в Figma до полной переработки стилей, страниц и компонентов',
-    preview: 'patients-main-1200.webp',
-    previewSmall: 'patients-main-600.webp',
+    preview: 'patients-1200.webp',
+    previewSmall: 'patients-600.webp',
     role: 'Frontend dev',
     stack: 'ANGULAR, TYPESCRIPT, ООП, FIGMA, MATERIAL UI',
     type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Start',
+    deploy: 'https://students.superjob.ru/',
+    github: '',
+    id: '27',
+    name: 'Start',
+    description:
+      'Развитие высоконагруженного карьерного портала: автоматизация страниц вузов и рейтингов, редизайн интерфейса и миграция с Material UI на Radix UI',
+    preview: 'start-1200.webp',
+    previewSmall: 'start-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, NEXT JS, REACT, FSD, REST API, RADIX UI, MATERIAL UI',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Почта',
+    deploy: '',
+    github: '',
+    id: '26',
+    name: 'Почта',
+    description: 'Промо-страница для Почты России в рамках фронтенд-системы Superjob',
+    preview: 'pochta-1200.webp',
+    previewSmall: 'pochta-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, REACT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Банк ВТБ',
+    deploy: 'https://www.superjob.ru/clients/bank-vtb-235578.html',
+    github: '',
+    id: '12',
+    name: 'Банк ВТБ',
+    description: 'Промо-страница для ВТБ в рамках фронтенд-системы Superjob',
+    preview: 'vtb-1200.webp',
+    previewSmall: 'vtb-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, REACT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Альфа-Банк',
+    deploy: 'https://www.superjob.ru/clients/alfa-bank-4430.html',
+    github: '',
+    id: '24',
+    name: 'Альфа-Банк',
+    description: 'Промо-страница для Альфабанка в рамках фронтенд-системы Superjob',
+    preview: 'alfabank-1200.webp',
+    previewSmall: 'alfabank-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, REACT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Beeline',
+    deploy: 'https://www.superjob.ru/clients/bilajn-38260.html',
+    github: '',
+    id: '25',
+    name: 'Beeline',
+    description: 'Промо-страница для Билайна в рамках фронтенд-системы Superjob',
+    preview: 'beeline-1200.webp',
+    previewSmall: 'beeline-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, REACT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта ЗПИФ Ходынский',
+    deploy: 'https://zpifhp.ru/',
+    github: '',
+    id: '8',
+    name: 'ЗПИФ Ходынский',
+    description:
+      'Разработка сайта для закрытого паевого инвестиционного фонда: от дизайн-макета в Figma до адаптивной верстки и интеграции с CMS WordPress',
+    preview: 'zpif-1200.webp',
+    previewSmall: 'zpif-600.webp',
+    role: 'Design, Frontend & Account Management',
+    stack: 'HTML, SCSS, JAVASCRIPT, CMS WORDPRESS',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Реннтек',
+    deploy: 'https://renntek.ru/',
+    github: '',
+    id: '6',
+    name: 'Реннтек',
+    description:
+      'Разработка сайта подземного паркинга: дизайн-макет в Figma, создание индивидуальной графики, интеграция с CMS WordPress',
+    preview: 'renntek-1200.webp',
+    previewSmall: 'renntek-600.webp',
+    role: 'Design, Frontend & Account Management',
+    stack: 'HTML, SCSS, JAVASCRIPT, CMS WORDPRESS',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Самокат',
+    deploy:
+      'https://russia.superjob.ru/clients/samokat-oficialnyj-partnjor-servisa-ooo-lider-konsalt-4063471.html',
+    github: '',
+    id: '9',
+    name: 'Самокат',
+    description: 'Промо-страница для Самоката в рамках фронтенд-системы Superjob',
+    preview: 'samokat-1200.webp',
+    previewSmall: 'samokat-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Лемана Про',
+    deploy: 'https://www.superjob.ru/clients/lemana-pro-lerua-merlen-190447.html',
+    github: '',
+    id: '13',
+    name: 'Лемана Про',
+    description: 'Промо-страница для Лемана Про в рамках фронтенд-системы Superjob',
+    preview: 'lemana-1200.webp',
+    previewSmall: 'lemana-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ, SWIPER',
+    type: 'commerce project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Portfolio',
+    deploy: 'https://enddless.github.io/my-portfolio/',
+    github: 'https://github.com/Enddless/my-portfolio',
+    id: '5',
+    name: 'Portfolio',
+    description: 'Разработка сайта-портфолио',
+    preview: 'portfolio-1200.webp',
+    previewSmall: 'portfolio-600.webp',
+    role: 'Design, Frontend dev',
+    stack: 'HTML, SCSS, REACT, JAVASCRIPT, FSD, OPENCODE',
+    type: 'pet project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Elite fire',
+    deploy: 'https://enddless.github.io/elite-fire/',
+    github: 'https://github.com/Enddless/elite-fire',
+    id: '14',
+    name: 'Elite fire',
+    description: 'Разработка сайта компании по продаже и установке каминов',
+    preview: 'elite-fire-1200.webp',
+    previewSmall: 'elite-fire-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JQUERY',
+    type: 'pet project',
+    isVisible: true
+  },
+  {
+    alt: 'изображение проекта Aeg service',
+    deploy: 'https://enddless.github.io/aeg-service/',
+    github: 'https://github.com/Enddless/aeg-service',
+    id: '15',
+    name: 'Aeg-service',
+    description: 'Разработка сайта сервисной компании с каталогами и перечнем услуг',
+    preview: 'aeg-1200.webp',
+    previewSmall: 'aeg-600.webp',
+    role: 'Frontend dev',
+    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ',
+    type: 'pet project',
     isVisible: true
   },
   {
@@ -90,65 +262,6 @@ export const projectsMock: Project[] = [
     stack: 'HTML, SCSS, JAVASCRIPT, REACT',
     type: 'commerce project',
     isVisible: false
-  },
-  {
-    alt: 'изображение проекта Банк ВТБ',
-    deploy: 'https://www.superjob.ru/clients/bank-vtb-235578.html',
-    github: '',
-    id: '12',
-    name: 'Банк ВТБ',
-    description: 'Промо-страница для ВТБ в рамках фронтенд-системы Superjob',
-    preview: 'vtb-min-1200.webp',
-    previewSmall: 'vtb-min-600.webp',
-    role: 'Frontend dev',
-    stack: 'HTML, SCSS, JAVASCRIPT, REACT, БЭМ, SWIPER',
-    type: 'commerce project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта ЗПИФ Ходынский',
-    deploy: 'https://zpifhp.ru/',
-    github: '',
-    id: '8',
-    name: 'ЗПИФ Ходынский',
-    description:
-      'Разработка сайта для закрытого паевого инвестиционного фонда: от дизайн-макета в Figma до адаптивной верстки и интеграции с CMS WordPress',
-    preview: 'zpif-xodynskij-min-1200.webp',
-    previewSmall: 'zpif-xodynskij-min-600.webp',
-    role: 'Design, Frontend & Account Management',
-    stack: 'HTML, SCSS, JAVASCRIPT, CMS WORDPRESS',
-    type: 'commerce project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта Реннтек',
-    deploy: 'https://renntek.ru/',
-    github: '',
-    id: '6',
-    name: 'Реннтек',
-    description:
-      'Разработка сайта подземного паркинга: дизайн-макет в Figma, создание индивидуальной графики, интеграция с CMS WordPress',
-    preview: 'renntek-min-11zon-1200.webp',
-    previewSmall: 'renntek-min-11zon-600.webp',
-    role: 'Design, Frontend & Account Management',
-    stack: 'HTML, SCSS, JAVASCRIPT, CMS WORDPRESS',
-    type: 'commerce project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта Самокат',
-    deploy:
-      'https://russia.superjob.ru/clients/samokat-oficialnyj-partnjor-servisa-ooo-lider-konsalt-4063471.html',
-    github: '',
-    id: '9',
-    name: 'Самокат',
-    description: 'Промо-страница для Самоката в рамках фронтенд-системы Superjob',
-    preview: 'samokat-min-1200.webp',
-    previewSmall: 'samokat-min-600.webp',
-    role: 'Frontend dev',
-    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ, SWIPER',
-    type: 'commerce project',
-    isVisible: true
   },
   {
     alt: 'изображение проекта ГКУ ЦОДД',
@@ -181,63 +294,6 @@ export const projectsMock: Project[] = [
     isVisible: false
   },
   {
-    alt: 'изображение проекта Лемана Про',
-    deploy: 'https://www.superjob.ru/clients/lemana-pro-lerua-merlen-190447.html',
-    github: '',
-    id: '13',
-    name: 'Лемана Про',
-    description: 'Промо-страница для Лемана Про в рамках фронтенд-системы Superjob',
-    preview: 'lemana-pro-min-1200.webp',
-    previewSmall: 'lemana-pro-min-600.webp',
-    role: 'Frontend dev',
-    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ, SWIPER',
-    type: 'commerce project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта Portfolio',
-    deploy: 'https://enddless.github.io/my-portfolio/',
-    github: 'https://github.com/Enddless/my-portfolio',
-    id: '5',
-    name: 'Portfolio',
-    description: 'Разработка сайта-портфолио',
-    preview: 'portfolio-1200.webp',
-    previewSmall: 'portfolio-600.webp',
-    role: 'Design, Frontend dev',
-    stack: 'HTML, SCSS, REACT, JAVASCRIPT, SWIPER JS, FSD, REDUX, OPENCODE',
-    type: 'pet project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта Elite fire',
-    deploy: 'https://enddless.github.io/elite-fire/',
-    github: 'https://github.com/Enddless/elite-fire',
-    id: '14',
-    name: 'Elite fire',
-    description: 'Разработка сайта компании по продаже и установке каминов',
-    preview: 'elite-fire-1200.webp',
-    previewSmall: 'elite-fire-600.webp',
-    role: 'Frontend dev',
-    stack: 'HTML, SCSS, JQUERY',
-    type: 'pet project',
-    isVisible: true
-  },
-  {
-    alt: 'изображение проекта Aeg service',
-    deploy: 'https://enddless.github.io/aeg-service/',
-    github: 'https://github.com/Enddless/aeg-service',
-    id: '15',
-    name: 'Aeg-service',
-    description: 'Разработка сайта сервисной компании с каталогами и перечнем услуг',
-    preview: 'aeg-service-1200.webp',
-    previewSmall: 'aeg-service-600.webp',
-    role: 'Frontend dev',
-    stack: 'HTML, SCSS, JAVASCRIPT, БЭМ',
-    type: 'pet project',
-    isVisible: true
-  },
-
-  {
     alt: 'изображение проекта Data light',
     deploy: 'https://enddless.github.io/data-light/',
     github: 'https://github.com/Enddless/data-light',
@@ -249,7 +305,7 @@ export const projectsMock: Project[] = [
     role: 'Frontend dev',
     stack: 'HTML, SCSS, БЭМ',
     type: 'pet project',
-    isVisible: true
+    isVisible: false
   },
   {
     alt: 'изображение проекта Rey-coffee',
@@ -264,9 +320,8 @@ export const projectsMock: Project[] = [
     stack:
       'HTML, SCSS, REACT, TYPESCRIPT, REDUX TOOLKIT, REDUX THUNK MIDDLEWARE, AXIOS, REACT-ROUTER',
     type: 'pet project',
-    isVisible: true
+    isVisible: false
   },
-
   {
     alt: 'изображение проекта Market',
     deploy: 'https://enddless.github.io/market',
@@ -279,7 +334,7 @@ export const projectsMock: Project[] = [
     role: 'Frontend dev',
     stack: 'HTML, SCSS, REACT, REDUX, REDUX TOOLKIT, TYPESCRIPT',
     type: 'pet project',
-    isVisible: true
+    isVisible: false
   },
   {
     alt: 'изображение проекта Dream house',
@@ -293,7 +348,7 @@ export const projectsMock: Project[] = [
     role: 'Frontend dev',
     stack: 'HTML, SCSS, БЭМ, JAVASCRIPT, SWIPER',
     type: 'pet project',
-    isVisible: true
+    isVisible: false
   },
   {
     alt: 'изображение проекта Tourist',
@@ -307,7 +362,7 @@ export const projectsMock: Project[] = [
     role: 'Frontend dev',
     stack: 'HTML, SCSS, REACT, GSAP',
     type: 'pet project',
-    isVisible: true
+    isVisible: false
   },
   {
     alt: 'изображение проекта 6 cities',

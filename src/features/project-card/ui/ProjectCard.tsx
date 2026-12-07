@@ -1,4 +1,4 @@
-import { ProjectStack, type Project } from '@/entities/project';
+import { ProjectStack, type Project, ProjectType } from '@/entities/project';
 import { LinkButton } from '@/shared/ui';
 
 import './ProjectCard.scss';
@@ -52,6 +52,15 @@ function ProjectCard({ project }: ProjectCardProps) {
             width='320'
           />
         </picture>
+
+        <span
+          className={`project-card__badge ${
+            project.type === ProjectType.PET ? 'project-card__badge--pet' : 'project-card__badge--commerce'
+          }`}
+        >
+          <span className='project-card__badge-dot' />
+          {project.type === ProjectType.PET ? 'Pet project' : 'Commerce'}
+        </span>
 
         <div className='project-card__links'>
           {project.deploy !== '' && (

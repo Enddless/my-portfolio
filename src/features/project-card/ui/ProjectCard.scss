@@ -18,12 +18,14 @@
     translate var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1);
 
-  @include hover {
-    translate: 0 -6px;
-    box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.25);
+  @include desktop-above {
+    @include hover {
+      translate: 0 -6px;
+      box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.25);
 
-    & .project-card__preview img {
-      scale: 1.04;
+      & .project-card__preview img {
+        scale: 1.04;
+      }
     }
   }
 
@@ -31,7 +33,6 @@
     position: relative;
     overflow: hidden;
     width: 100%;
-    height: var(--preview-height);
     border-radius: var(--border-radius-media);
 
     img {
@@ -39,7 +40,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: top;
+      object-position: center;
       transition: scale var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1);
     }
   }
@@ -92,6 +93,68 @@
     margin-top: auto;
     font-size: 12px;
     color: var(--cl-accent);
+  }
+
+  &__badge {
+    position: absolute;
+    top: var(--card-padding);
+    left: var(--card-padding);
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    column-gap: 7px;
+    padding: 4px 8px;
+    border-radius: var(--radius-pill);
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px) saturate(1.2);
+    -webkit-backdrop-filter: blur(8px) saturate(1.2);
+    box-shadow: 0 4px 14px -4px rgba(0, 0, 0, 0.35);
+    transition:
+      background-color var(--transition-duration) ease,
+      color var(--transition-duration) ease,
+      border-color var(--transition-duration) ease,
+      transform var(--transition-duration) ease;
+
+    @include desktop-above {
+      @include hover {
+        transform: translateY(-1px);
+      }
+    }
+
+    @include tablet {
+      top: 12px;
+      left: 12px;
+    }
+
+    @include mobile {
+      top: 10px;
+      left: 10px;
+
+      font-size: 8px;
+    }
+  }
+
+  &__badge-dot {
+    @include square(6px);
+    border-radius: 50%;
+    background-color: currentColor;
+    opacity: 0.95;
+    box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 40%, transparent);
+  }
+
+  &__badge--pet {
+    color: var(--cl-accent);
+    background-color: color-mix(in srgb, var(--cl-accent) 35%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cl-accent) 60%, transparent);
+  }
+
+  &__badge--commerce {
+    color: var(--cl-card-text-alt);
+    background-color: color-mix(in srgb, var(--cl-card-text-alt) 35%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cl-card-text-alt) 60%, transparent);
   }
 }
 

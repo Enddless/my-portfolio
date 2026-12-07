@@ -1,9 +1,6 @@
 @import '../../../shared/styles/mixins';
 @import '../../../shared/styles/media';
 
-$tile-spans-desktop: 2, 2, 2, 3, 3;
-$tile-spans-tablet: 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2;
-
 .projects {
   &__inner {
     position: relative;
@@ -33,25 +30,9 @@ $tile-spans-tablet: 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2;
       gap: 24px;
     }
 
-    @include tablet-above {
-      grid-template-columns: repeat(4, 1fr);
-
-      @for $i from 1 through length($tile-spans-tablet) {
-        .projects__tile:nth-child(#{length($tile-spans-tablet)}n + #{$i}) {
-          grid-column: span nth($tile-spans-tablet, $i);
-        }
-      }
-    }
-
     @include desktop-above {
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 30px;
-
-      @for $i from 1 through length($tile-spans-desktop) {
-        .projects__tile:nth-child(#{length($tile-spans-desktop)}n + #{$i}) {
-          grid-column: span nth($tile-spans-desktop, $i);
-        }
-      }
     }
   }
 

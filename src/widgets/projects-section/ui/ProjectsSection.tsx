@@ -1,8 +1,9 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 
 import type { Project } from '@/entities/project';
 import { ProjectCard } from '@/features/project-card';
 import { filterProjects, ProjectFilter, type ProjectFilterValue } from '@/features/project-filter';
+import { useAppear } from '@/shared/lib/hooks';
 import { Spinner, Title } from '@/shared/ui';
 
 import './ProjectsSection.scss';
@@ -11,8 +12,8 @@ interface ProjectsSectionProps {
   projectsList?: Project[];
 }
 
-const INITIAL_VISIBLE_COUNT = 10;
-const LOAD_MORE_STEP = 5;
+const INITIAL_VISIBLE_COUNT = 9;
+const LOAD_MORE_STEP = 3;
 const STAGGER_STEP_MS = 80;
 
 function ProjectsSection({ projectsList = [] }: ProjectsSectionProps) {
@@ -37,10 +38,13 @@ function ProjectsSection({ projectsList = [] }: ProjectsSectionProps) {
     setVisibleCount((count) => count + LOAD_MORE_STEP);
   };
 
+  const titleRef = useRef<HTMLDivElement>(null);
+  useAppear(titleRef);
+
   return (
     <section className='section projects' id='Проекты'>
       <div className='projects__inner container'>
-        <div className='projects__title'>
+        <div className='projects__title section-appear' ref={titleRef}>
           <Title text='Проекты' />
         </div>
 
