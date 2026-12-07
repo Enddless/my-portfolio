@@ -146,15 +146,15 @@
   }
 
   &__badge--pet {
-    color: var(--cl-accent);
-    background-color: color-mix(in srgb, var(--cl-accent) 35%, transparent);
-    border: 1px solid color-mix(in srgb, var(--cl-accent) 60%, transparent);
-  }
-
-  &__badge--commerce {
     color: var(--cl-card-text-alt);
     background-color: color-mix(in srgb, var(--cl-card-text-alt) 35%, transparent);
     border: 1px solid color-mix(in srgb, var(--cl-card-text-alt) 60%, transparent);
+  }
+
+  &__badge--commerce {
+    color: var(--cl-accent);
+    background-color: color-mix(in srgb, var(--cl-accent) 35%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cl-accent) 60%, transparent);
   }
 }
 
