@@ -2,7 +2,7 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/my-portfolio/logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="/my-portfolio/logo.svg?v=2" />
     <link
       rel="preload"
       href="/my-portfolio/assets/Unbounded-cyrillic-C627f1f8.woff2"
@@ -60,6 +60,14 @@
     <meta name="author" content="Иващенко Диана" />
     <title>Портфолио Иващенко Дианы &mdash; веб-разработка</title>
     <script type="text/javascript">
+      (function () {
+        var saved = localStorage.getItem('color-scheme');
+        var scheme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-color-scheme', scheme);
+      })();
+    </script>
+
+    <script type="text/javascript">
       (function (l) {
         if (l.search[1] === '/') {
           var decoded = l.search
@@ -77,7 +85,7 @@
         }
       })(window.location);
     </script>
-    <script type="module" crossorigin src="/my-portfolio/assets/index-t8UOBYiy.js"></script>
+    <script type="module" crossorigin src="/my-portfolio/assets/index-Dc72yXUR.js"></script>
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/react-Cvg_wBWx.js">
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/scheduler-8y5VlOXR.js">
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/react-dom-CY2INnf7.js">
@@ -91,7 +99,7 @@
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/immer-gBkVrsED.js">
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/redux-thunk-ClJT1hhx.js">
     <link rel="modulepreload" crossorigin href="/my-portfolio/assets/@reduxjs-GPPI2amR.js">
-    <link rel="stylesheet" crossorigin href="/my-portfolio/assets/index-C5zU8j5V.css">
+    <link rel="stylesheet" crossorigin href="/my-portfolio/assets/index-B18ZZUYw.css">
   </head>
 
   <body>
