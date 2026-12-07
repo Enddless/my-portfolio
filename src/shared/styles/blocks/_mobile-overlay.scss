@@ -18,7 +18,6 @@
     display: flex;
     justify-content: end;
     align-items: center;
-    height: 45px;
   }
 
   &__list {
@@ -38,10 +37,29 @@
   }
 
   &__body {
-    height: calc(100svh - 45px - 40px);
+    height: calc(100svh - 40px - 60px);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
   }
+  &__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+
+    .mobile-overlay__close-button-wrapper {
+      height: auto;
+      padding: 0;
+    }
+  }
+
+  &__logo {
+    max-height: 64px;
+    width: 32px;
+    height: 32px;
+    color: var(--cl-header-text);
+  }
 }
+

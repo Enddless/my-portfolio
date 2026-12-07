@@ -1,17 +1,22 @@
 .cross-button {
   @include reset-button;
-  @include square(24px);
+  @include square(50px);
 
   position: relative;
   border-radius: var(--border-radius-small);
   cursor: pointer;
 
+  @include hover {
+    background-color: var(--cl-accent);
+  }
+
   &::before,
   &::after {
+    @include absolute-center;
     content: '';
     position: absolute;
-    left: 0;
-    width: 100%;
+
+    width: 60%;
     height: 2px;
     background: var(--cl-burger);
     border-radius: 5px;
@@ -24,3 +29,4 @@
     transform: rotate(-45deg);
   }
 }
+

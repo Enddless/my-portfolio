@@ -40,14 +40,34 @@
   &__inner {
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
+    justify-content: space-between;
     gap: 20px;
 
     @include tablet {
       text-align: right;
-      justify-content: flex-end;
+      justify-content: space-between;
     }
+  }
+
+  &__nav-switcher {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    min-width: 0;
+
+    @include mobile {
+      justify-content: end;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 16px;
+    max-width: 280px;
+    width: 100%;
   }
 
   &__menu {

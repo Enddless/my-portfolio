@@ -2,11 +2,10 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import { ColorSchemeContext, type ColorScheme } from '@/shared/config/color-scheme';
 
-const LOGO_PATH =
-  'm193.39355,1544.63721c-11,-2 -44,-9 -72,-15c-29,-6 -55,-14 -57,-18c-3,-4 4,-104 14,-222c11,-118 20,-220 20,-228c0,-19 70,-7 136,23c72,33 129,88 164,160c37,74 46,143 31,218c-11,50 -16,58 -44,68c-35,12 -161,22 -192,14zm88,-75c12,-17 21,-49 24,-92c5,-61 3,-72 -30,-141c-33,-69 -82,-135 -93,-124c-2,3 5,87 16,188c11,100 20,187 20,192c0,19 43,2 63,-23z';
+const LOGO_SVG = `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 6H46C52.6274 6 58 11.3726 58 18V46C58 52.6274 52.6274 58 46 58H18C11.3726 58 6 52.6274 6 46V18C6 11.3726 11.3726 6 18 6Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" /><path d="M20 20V44Z" fill="currentColor" /><path d="M20 20V44" stroke-width="3" stroke-linecap="round" stroke="currentColor" /><path d="M20 20C24 20 27 22 29 26C31 30 32 34 32 38C32 42 32 46.5 29 50C25 54 22 55 20 56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" /><path d="M37 20V44Z" fill="currentColor" /><path d="M37 20V44" stroke-width="3" stroke-linecap="round" stroke="currentColor" /><path d="M35 20H39ZM35 44H39Z" fill="currentColor" /><path d="M35 20H39M35 44H39" stroke-width="3" stroke-linecap="round" stroke="currentColor" /><path d="M50 44H44V50H50V44Z" fill="currentColor" /></svg>`;
 
 function applyFavicon(accentColor: string) {
-  const svg = `<svg width="50" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 60" preserveAspectRatio="xMidYMid meet"><g transform="translate(0 160) scale(0.1 -0.1)" fill="${accentColor}"><path d="${LOGO_PATH}" /></g></svg>`;
+  const svg = LOGO_SVG.replace(/currentColor/g, accentColor);
 
   const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
   const favicon = document.querySelector<HTMLLinkElement>('link[rel*="icon"]');
@@ -21,10 +20,16 @@ interface ColorSchemeProviderProps {
 }
 
 export function ColorSchemeProvider({ children }: ColorSchemeProviderProps) {
-  const [colorScheme, setColorScheme] = useState<ColorScheme>('dark');
+  const [colorScheme, setColorScheme] = useState<ColorScheme>(() => {
+    if (typeof window === 'undefined') return 'dark';
+    const saved = localStorage.getItem('color-scheme');
+    if (saved === 'dark' || saved === 'light') return saved;
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  });
 
   useEffect(() => {
     document.documentElement.setAttribute('data-color-scheme', colorScheme);
+    localStorage.setItem('color-scheme', colorScheme);
 
     const accentColor = getComputedStyle(document.documentElement)
       .getPropertyValue('--cl-accent')

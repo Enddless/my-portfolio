@@ -1,18 +1,27 @@
+import { useRef } from 'react';
+
 import { contactsMock } from '@/entities/contact';
+import { useAppear } from '@/shared/lib/hooks';
 import { Icon, Title } from '@/shared/ui';
 
 import './Contacts.scss';
 
 function Contacts() {
+  const titleRef = useRef<HTMLDivElement>(null);
+  const leadRef = useRef<HTMLParagraphElement>(null);
+
+  useAppear(titleRef);
+  useAppear(leadRef);
+
   return (
     <section className='section contacts' id='Контакты'>
       <div className='contacts__inner container'>
-        <div className='contacts__title'>
+        <div className='contacts__title section-appear' ref={titleRef}>
           <Title text='Контакты' />
         </div>
 
         <div className='contacts__content'>
-          <p className='contacts__lead'>
+          <p className='contacts__lead section-appear' ref={leadRef}>
             Открыта к новым проектам и интересным задачам. Напишите мне удобным
             способом&nbsp;&mdash;&nbsp;отвечаю быстро и всегда на связи
           </p>

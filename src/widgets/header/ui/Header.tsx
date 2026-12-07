@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { ThemeSwitcher } from '@/features/theme-switcher';
-import { NavLink, Snow } from '@/shared/ui';
+import { Logo, NavLink, Snow } from '@/shared/ui';
 
 import './Header.scss';
 
@@ -54,53 +54,68 @@ function Header() {
     : 'header header--visible';
 
   return (
-    <header className={headerClassName}>
-      <div className='header__wrapper'>
-        <Snow />
+    <>
+      <header className={headerClassName}>
+        <div className='header__wrapper'>
+          <Snow />
 
-        <div className='header__inner container'>
-          <nav className='header__menu hidden-mobile'>
-            <ul className='header__menu-list'>
-              {anchors.map(({ title, anchor }) => (
-                <li className='header__menu-item' key={anchor}>
-                  <NavLink label={title} onClick={() => scrollToSection(anchor)} />
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div className='header__inner container'>
+            <Logo className='header__logo' />
 
-          <ThemeSwitcher />
+            <div className='header__nav-switcher'>
+              <nav className='header__menu hidden-mobile'>
+                <ul className='header__menu-list'>
+                  {anchors.map(({ title, anchor }) => (
+                    <li className='header__menu-item' key={anchor}>
+                      <NavLink label={title} onClick={() => scrollToSection(anchor)} />
+                    </li>
+                  ))}
+                </ul>
+              </nav>
 
-          <button className='burger-button visible-mobile' onClick={openModal} type='button'>
-            <span className='visually-hidden'>Открыть меню навигации</span>
-          </button>
-
-          <dialog className='mobile-overlay visible-mobile' id='mobileOverlay' ref={dialogRef}>
-            <form className='mobile-overlay__close-button-wrapper' method='dialog'>
-              <button className='mobile-overlay__close-button cross-button' type='submit'>
-                <span className='visually-hidden'>Закрыть меню навигации</span>
-              </button>
-            </form>
-
-            <div className='mobile-overlay__body'>
-              <ul className='mobile-overlay__list'>
-                {anchors.map(({ title, anchor }) => (
-                  <li className='mobile-overlay__item' key={anchor}>
-                    <NavLink
-                      label={title}
-                      onClick={() => {
-                        scrollToSection(anchor);
-                        closeModal();
-                      }}
-                    />
-                  </li>
-                ))}
-              </ul>
+              <ThemeSwitcher />
             </div>
-          </dialog>
+
+            <button
+              className='burger-button visible-mobile'
+              onClick={openModal}
+              type='button'>
+              <span className='visually-hidden'>Открыть меню навигации</span>
+            </button>
+          </div>
         </div>
-      </div>
-    </header>
+      </header>
+      <dialog
+        className='mobile-overlay visible-mobile'
+        id='mobileOverlay'
+        ref={dialogRef}>
+        <div className='mobile-overlay__top'>
+          <Logo className='mobile-overlay__logo' />
+
+          <form className='mobile-overlay__close-button-wrapper' method='dialog'>
+            <button className='mobile-overlay__close-button cross-button' type='submit'>
+              <span className='visually-hidden'>Закрыть меню навигации</span>
+            </button>
+          </form>
+        </div>
+
+        <div className='mobile-overlay__body'>
+          <ul className='mobile-overlay__list'>
+            {anchors.map(({ title, anchor }) => (
+              <li className='mobile-overlay__item' key={anchor}>
+                <NavLink
+                  label={title}
+                  onClick={() => {
+                    scrollToSection(anchor);
+                    closeModal();
+                  }}
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </dialog>
+    </>
   );
 }
 

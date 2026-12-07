@@ -1,5 +1,6 @@
 import { useEffect, useRef, type CSSProperties } from 'react';
 
+
 import angularIcon from '@shared/assets/skills/angular.svg';
 import cssIcon from '@shared/assets/skills/css.svg';
 import figmaIcon from '@shared/assets/skills/figma.svg';
@@ -17,6 +18,7 @@ import sassIcon from '@shared/assets/skills/sass.svg';
 import typescriptIcon from '@shared/assets/skills/typescript.svg';
 import wordpressIcon from '@shared/assets/skills/wordpress.svg';
 
+import { useAppear } from '@/shared/lib/hooks';
 import { Title } from '@/shared/ui';
 
 import './Skills.scss';
@@ -50,6 +52,9 @@ const STAGGER = 70;
 
 const Skills = () => {
   const refGrid = useRef<HTMLUListElement>(null);
+  const titleRef = useRef<HTMLDivElement>(null);
+
+  useAppear(titleRef);
 
   useEffect(() => {
     const grid = refGrid.current;
@@ -92,7 +97,7 @@ const Skills = () => {
   return (
     <section className='section skills' id='Навыки'>
       <div className='skills__inner container'>
-        <div className='skills__title'>
+        <div className='skills__title section-appear' ref={titleRef}>
           <Title text='Навыки' />
         </div>
 
