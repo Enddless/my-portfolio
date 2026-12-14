@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 export type IconName =
   | 'arrow-left'
   | 'arrow-right'
+  | 'arrow-top-right'
   | 'arrow-up'
   | 'code'
   | 'deploy'
@@ -44,6 +45,27 @@ const icons: Record<IconName, IconDefinition> = {
         strokeLinecap='round'
         strokeLinejoin='round'
       />
+    )
+  },
+  'arrow-top-right': {
+    viewBox: '0 0 24 24',
+    content: (
+      <>
+        <path
+          d='M7 17L17 7'
+          stroke='currentColor'
+          strokeWidth='2'
+          strokeLinecap='round'
+          strokeLinejoin='round'
+        />
+        <path
+          d='M7 7h10v10'
+          stroke='currentColor'
+          strokeWidth='2'
+          strokeLinecap='round'
+          strokeLinejoin='round'
+        />
+      </>
     )
   },
   'arrow-up': {
@@ -271,3 +293,4 @@ function Icon({ name, className, title }: IconProps) {
 }
 
 export default Icon;
+

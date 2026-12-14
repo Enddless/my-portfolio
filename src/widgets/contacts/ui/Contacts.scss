@@ -1,48 +1,57 @@
-@import '../../../shared/styles/mixins';
 @import '../../../shared/styles/media';
+@import '../../../shared/styles/mixins';
 
 .contacts {
-  &__title {
-    margin-bottom: 40px;
+  position: relative;
 
-    & .title {
-      @include hover {
-        color: var(--cl-title);
-      }
+  &__inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+
+    @include desktop-above {
+      flex-direction: row;
+      align-items: flex-start;
     }
   }
 
   &__content {
     display: flex;
     flex-direction: column;
-    row-gap: 30px;
+    gap: 24px;
+    flex: 1;
+  }
+
+  &__title-block {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
   }
 
   &__lead {
-    @include fluid-text(22, 16);
+    @include fluid-text(20, 16);
 
-    max-width: 720px;
+    max-width: 480px;
     color: var(--cl-card-text);
-    line-height: 1.4;
+    line-height: 1.5;
   }
 
   &__list {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-
-    @include desktop-above {
-      grid-template-columns: repeat(2, 1fr);
-    }
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
   }
 
   &__link {
     display: flex;
     align-items: center;
-    column-gap: 20px;
-    height: 100%;
-    padding: 20px;
-    border: 1px solid color-mix(in srgb, var(--cl-accent) 35%, transparent);
+    justify-content: space-between;
+    height: 72px;
+    padding: 0 24px;
+    border: 1px solid color-mix(in srgb, var(--cl-body-text) 12%, transparent);
     border-radius: var(--border-radius-large);
     @include glass-surface;
     box-shadow: var(--shadow);
@@ -50,24 +59,27 @@
       border-color var(--transition-duration) ease,
       background-color var(--transition-duration) ease;
 
-    @include hover {
+    &:hover {
       border-color: var(--cl-accent);
-      background-color: color-mix(
-        in srgb,
-        var(--cl-accent) 10%,
-        color-mix(in srgb, var(--cl-body) 60%, transparent)
-      );
+      background-color: color-mix(in srgb, var(--cl-accent) 8%, var(--cl-card-surface));
     }
   }
 
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+    min-width: 0;
+  }
+
   &__icon {
-    @include square(52px);
+    @include square(44px);
 
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    padding: 12px;
     border-radius: 50%;
     color: var(--cl-accent);
     background-color: color-mix(in srgb, var(--cl-accent) 12%, transparent);
@@ -76,30 +88,38 @@
   &__info {
     display: flex;
     flex-direction: column;
-    row-gap: 6px;
+    row-gap: 2px;
     min-width: 0;
   }
 
   &__label {
-    @include fluid-text(14, 12);
+    @include fluid-text(12, 11);
 
     color: var(--cl-card-text-alt);
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
   }
 
   &__value {
-    @include fluid-text(19, 16);
+    @include fluid-text(14, 12);
 
     color: var(--cl-card-text);
     overflow-wrap: anywhere;
   }
 
+  &__arrow {
+    @include square(24px);
+    flex-shrink: 0;
+    margin-left: auto;
+    color: var(--cl-card-text-alt);
+    transition:
+      transform var(--transition-duration) ease,
+      color var(--transition-duration) ease;
+  }
+
   &__item--last-odd {
     @include tablet {
-      @include mobile-above {
-        grid-column: 1 / -1;
-      }
+      width: 100%;
     }
   }
 }

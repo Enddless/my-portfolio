@@ -1,3 +1,5 @@
+@import '../../../shared/styles/media';
+
 .blob {
   position: absolute;
   left: 0;
@@ -69,6 +71,12 @@
     border-radius: 50%;
     filter: blur(70px);
     opacity: 0.9;
+  }
+}
+
+@include mobile {
+  .blob__drop {
+    animation: none !important;
   }
 }
 

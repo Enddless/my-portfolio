@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { ThemeSwitcher } from '@/features/theme-switcher';
-import { Logo, NavLink, Snow } from '@/shared/ui';
+import { Logo, NavLink } from '@/shared/ui';
 
 import './Header.scss';
 
@@ -14,7 +14,6 @@ const anchors: AnchorItem[] = [
   { title: 'Обо мне', anchor: 'Обо мне' },
   { title: 'Проекты', anchor: 'Проекты' },
   { title: 'Почему я', anchor: 'Почему я' },
-  { title: 'Навыки', anchor: 'Навыки' },
   { title: 'Контакты', anchor: 'Контакты' }
 ];
 
@@ -57,8 +56,6 @@ function Header() {
     <>
       <header className={headerClassName}>
         <div className='header__wrapper'>
-          <Snow />
-
           <div className='header__inner container'>
             <Logo className='header__logo' />
 
@@ -120,3 +117,4 @@ function Header() {
 }
 
 export default Header;
+

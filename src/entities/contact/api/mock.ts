@@ -27,15 +27,6 @@ export const contactsMock: Contact[] = [
     icon: 'github',
     ariaLabel: 'Перейти на GitHub Enddless',
     external: true
-  },
-  {
-    id: 'email',
-    label: 'Почта',
-    value: 'ivdiana14500@gmail.com',
-    href: 'mailto:ivdiana14500@gmail.com',
-    icon: 'email',
-    ariaLabel: 'Написать на почту ivdiana14500@gmail.com',
-    external: false
   }
 ];
 

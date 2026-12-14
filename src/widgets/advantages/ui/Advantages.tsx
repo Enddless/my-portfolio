@@ -21,22 +21,19 @@ const advantages: Advantage[] = [
     description: `Коммерческие проекты для медицины, финтеха и${nbsp}e-commerce: от${nbsp}прототипа и${nbsp}вёрстки до${nbsp}продакшена`
   },
   {
-    icon: 'code',
-    title: 'React и TypeScript',
-    description:
-      `Компонентный подход, строгая типизация, состояние в Redux Toolkit${nbsp}—${nbsp}предсказуемый код без магии`
+    icon: 'layers',
+    title: 'Сборка с нуля и по макету',
+    description: `Перенос дизайна из${nbsp}Figma или проектирование лендинга сразу в${nbsp}коде,${nbsp}если макета ещё нет`
   },
   {
-    icon: 'layers',
-    title: 'Чистая архитектура',
-    description:
-      `Feature-Sliced Design (FSD): слои, публичные API слайсов и изолированные сегменты${nbsp}—${nbsp}проект легко масштабировать`
+    icon: 'code',
+    title: 'Современный стек',
+    description: `Актуальные инструменты разработки: живые интерфейсы и${nbsp}понятный код,${nbsp}который легко поддерживать`
   },
   {
     icon: 'shield',
-    title: 'Продукт и качество',
-    description:
-      `Адаптив от${nbsp}320${nbsp}px, доступность, Core Web Vitals и ленивая загрузка${nbsp}—${nbsp}с${nbsp}акцентом на производительность и стабильность`
+    title: 'Аккуратность и скорость',
+    description: `Проверка на${nbsp}разных экранах от${nbsp}320${nbsp}px, сжатие графики и${nbsp}оптимизация`
   }
 ];
 
@@ -111,3 +108,4 @@ function Advantages() {
 }
 
 export default Advantages;
+

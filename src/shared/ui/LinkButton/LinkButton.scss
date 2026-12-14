@@ -7,19 +7,25 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6px;
-  border-radius: 50%;
-  color: var(--cl-button-text);
-  background-color: var(--cl-button-background);
-  border: 1px solid var(--cl-button-border);
+  padding: 0;
+  color: #ffffff;
+  background-color: var(--cl-accent);
+  border: 1px solid var(--cl-accent);
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(8px) saturate(1.2);
   cursor: pointer;
   transition:
-    color var(--transition-duration) ease,
     background-color var(--transition-duration) ease,
+    border-color var(--transition-duration) ease,
     filter var(--transition-duration) ease;
 
   @include hover {
-    color: var(--cl-button-text);
-    filter: brightness(1.15);
+    background-color: var(--cl-accent-deep);
+    border-color: var(--cl-accent-deep);
+  }
+
+  svg {
+    width: 12px;
+    height: 12px;
   }
 }

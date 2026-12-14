@@ -10,13 +10,13 @@
       type="font/woff2"
       crossorigin
     />
-    <link
+    <!-- <link
       rel="preload"
       href="/src/shared/assets/fonts/Unbounded-latin.woff2"
       as="font"
       type="font/woff2"
       crossorigin
-    />
+    /> -->
     <link rel="canonical" href="https://enddless.github.io/my-portfolio/" />
 
     <meta
@@ -62,7 +62,9 @@
     <script type="text/javascript">
       (function () {
         var saved = localStorage.getItem('color-scheme');
-        var scheme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        var scheme =
+          saved ||
+          (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
         document.documentElement.setAttribute('data-color-scheme', scheme);
       })();
     </script>

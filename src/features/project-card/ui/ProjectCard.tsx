@@ -53,12 +53,7 @@ function ProjectCard({ project }: ProjectCardProps) {
           />
         </picture>
 
-        <span
-          className={`project-card__badge ${
-            project.type === ProjectType.PET
-              ? 'project-card__badge--pet'
-              : 'project-card__badge--commerce'
-          }`}>
+        <span className='project-card__badge'>
           <span className='project-card__badge-dot' />
           {project.type === ProjectType.PET ? 'Pet' : 'Commerce'}
         </span>

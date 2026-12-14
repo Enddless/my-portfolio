@@ -1,90 +1,40 @@
 @import '../../../shared/styles/mixins';
 @import '../../../shared/styles/media';
 
-.skills {
-  &__title {
-    margin-bottom: 40px;
+.skills__inner {
+  margin-top: 30px;
+}
 
-    & .title {
-      @include hover {
-        color: inherit;
-      }
-    }
-  }
+.skills__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: stretch;
 
-  &__grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-    gap: 20px;
-
-    @include mobile {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-    }
-  }
-
-  &__card {
-    --accent-color: var(--cl-accent);
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 128px;
-    padding: 18px 14px;
-    border: 1px solid color-mix(in srgb, var(--cl-body-text) 8%, transparent);
-    border-radius: var(--border-radius-large);
-    @include glass-surface;
-    box-shadow: var(--shadow);
-    text-align: center;
-    transition-property: opacity, translate, scale;
-    transition-duration: var(--transition-duration);
-    transition-timing-function: ease;
-  }
-
-  &__grid--animated &__card {
-    opacity: 0;
-    translate: 0 15px;
-    scale: 0.94;
-  }
-
-  &__grid--animated &__card--visible {
-    opacity: 1;
-    translate: 0 0;
-    scale: 1;
-  }
-
-  &__icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    color: var(--accent-color);
-    background-color: color-mix(in srgb, var(--accent-color) 14%, transparent);
-
-    img {
-      width: 26px;
-      height: 26px;
-      object-fit: contain;
-    }
-  }
-
-  &__name {
-    @include fluid-text(16, 13);
-
-    font-family: var(--font-family-secondary);
-    line-height: 1.2;
-    color: var(--cl-body-text);
+  @include mobile {
+    gap: 12px;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .skills__grid--animated .skills__card {
-    opacity: 1;
-    translate: 0 0;
-    scale: 1;
-  }
+.skills__card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
 }
+
+.skills__badge {
+  font-size: 10px;
+  padding: 6px 14px;
+
+  border-radius: var(--radius-pill);
+  background-color: color-mix(in srgb, var(--cl-accent) 10%, transparent);
+  color: var(--cl-card-text);
+  font-weight: 300;
+
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+

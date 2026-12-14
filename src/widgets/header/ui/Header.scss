@@ -21,7 +21,11 @@
   }
 
   &--scrolled .header__wrapper {
-    background: var(--bg-header-scroll);
+    background: color-mix(in srgb, var(--cl-body) 85%, transparent);
+
+    backdrop-filter: blur(20px) saturate(115%);
+    border-bottom: 1px solid color-mix(in srgb, var(--cl-body-text) 12%);
+    box-shadow: var(--shadow);
     padding-top: 20px;
     padding-bottom: 20px;
   }

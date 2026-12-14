@@ -92,11 +92,11 @@ export const projectsMock: Project[] = [
     isVisible: true
   },
   {
-    alt: 'изображение проекта Почта',
+    alt: 'изображение проекта Почта России',
     deploy: '',
     github: '',
     id: '26',
-    name: 'Почта',
+    name: 'Почта России',
     description: 'Промо-страница для Почты России в рамках фронтенд-системы Superjob',
     preview: 'pochta-1200.webp',
     previewSmall: 'pochta-600.webp',

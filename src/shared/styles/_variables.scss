@@ -4,7 +4,7 @@
   --border-radius-media: 12px;
   --radius-pill: 60px;
 
-  --font-family-base: 'Unbounded', system-ui, sans-serif;
+  --font-family-base: 'Onest', system-ui, sans-serif;
   --font-family-secondary: 'Unbounded', system-ui, sans-serif;
   --container-width: 1400px;
   --container-padding-x: 20px;
@@ -14,21 +14,18 @@
 
   --transition-duration: 0.8s;
 
-  --cl-light-gray: #a8a8a8;
-
   --card-padding: 12px;
-  --link-icon-size: 32px;
+  --link-icon-size: 24px;
   --contact-icon-size: 40px;
   --lead-photo-size: clamp(200px, 24vw, 340px);
   --lead-photo-brightness: 75%;
   --scroll-offset: 50px;
-  --logo-size: 34px;
 }
 
 :root[data-color-scheme='dark'] {
   --shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.3);
 
-  --cl-body: #131a16;
+  --cl-body: #1a1c1b;
   --cl-body-text: #e3e8e5;
 
   --cl-svg-fill: #131a16;
@@ -37,82 +34,82 @@
   --cl-body-scroll: #0e1310;
   --cl-body-scroll-thumb: #2d3d33;
 
-  --cl-accent: #8daa96;
-  --cl-accent-deep: #8daa96;
+  --cl-accent: #4a7c59;
+  --cl-accent-deep: #3d6a4f;
 
-  --cl-lead-overlay-gradient: linear-gradient(180deg, #1a241f 0%, #131a16 60%);
+  --cl-lead-overlay-gradient: linear-gradient(180deg, #111827 0%, #0b1118 60%);
 
   --cl-0: #1b3524;
   --cl-25: #132a1c;
   --cl-65: #1c3f2b;
   --cl-90: #224d34;
 
-  --cl-header-text: #e3e8e5;
-  --bg-header-scroll: rgba(19, 26, 22, 0.85);
+  --cl-header-text: #f8fafc;
 
   --cl-title: #ffffff;
 
-  --cl-burger: #e3e8e5;
-  --cl-burger-text: #e3e8e5;
+  --cl-burger: #f8fafc;
+  --cl-burger-text: #f8fafc;
   --cl-dialog-background: #1c2621;
 
-  --cl-footer-text: #e3e8e5;
+  --cl-button-text: #ffffff;
+  --cl-button-background: #4a7c59;
+  --cl-button-border: #4a7c59;
 
-  --cl-button-text: #131a16;
-  --cl-button-background: #8daa96;
-  --cl-button-border: #8daa96;
+  --cl-card-text: #d8e4dc;
+  --cl-card-text-alt: #8fa393;
+  --cl-card-accent: #4a7c59;
 
-  --cl-card-text: #c1c9c4;
-  --cl-card-text-alt: #6b7c72;
-  --cl-card-stack: #8daa96;
+  --cl-card-surface-base: color-mix(in srgb, var(--cl-body) 15%, transparent);
+  --cl-card-surface: #1d201e;
 
   --cl-switcher-background: #1c2621;
-  --cl-switcher-icon-background: #e3e8e5;
-  --cl-switcher-icon-background-alt: #131a16;
+  --cl-switcher-icon-background: #f8fafc;
+  --cl-switcher-icon-background-alt: #0b1118;
 }
-
 :root[data-color-scheme='light'] {
   --shadow: 0 12px 28px -12px rgba(91, 104, 105, 0.2);
 
-  --cl-body: #f7f6f3;
-  --cl-body-text: #212523;
+  --cl-body: #f8fafc;
+  --cl-body-text: #0f172a;
 
-  --cl-svg-fill: #212523;
-  --cl-svg-fill-base: #f7f6f3;
+  --cl-svg-fill: #0f172a;
+  --cl-svg-fill-base: #f8fafc;
 
   --cl-body-scroll: #ebeae6;
   --cl-body-scroll-thumb: #c7c6c1;
 
-  --cl-accent: #5a9070;
-  --cl-accent-deep: #45795a;
+  --cl-accent: #4a7c59;
+  --cl-accent-deep: #3d6a4f;
 
-  --cl-lead-overlay-gradient: linear-gradient(180deg, #efefea 0%, #f7f6f3 70%);
+  --cl-lead-overlay-gradient: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 70%);
 
   --cl-0: #c6d1c9;
   --cl-25: #b4c2b9;
   --cl-65: #96aa9d;
   --cl-90: #7d9487;
 
-  --cl-header-text: #212523;
-  --bg-header-scroll: rgba(247, 246, 243, 0.85);
+  --cl-header-text: #0f172a;
 
-  --cl-title: #161a18;
+  --cl-title: #0f172a;
 
-  --cl-burger: #212523;
-  --cl-burger-text: #212523;
-  --cl-dialog-background: #ebeae6;
+  --cl-burger: #0f172a;
+  --cl-burger-text: #0f172a;
+  --cl-dialog-background: #f1f5f9;
 
-  --cl-footer-text: #f7f6f3;
+  --cl-button-text: #ffffff;
+  --cl-button-background: #4a7c59;
+  --cl-button-border: #4a7c59;
 
-  --cl-button-text: #f7f6f3;
-  --cl-button-background: #45795a;
-  --cl-button-border: #45795a;
+  --cl-card-text: #0f172a;
+  --cl-card-text-alt: #64748b;
+  --cl-card-accent: #3d6a4f;
 
-  --cl-card-text: #212523;
-  --cl-card-text-alt: #6b736e;
-  --cl-card-stack: #5a9070;
+  --cl-card-surface-base: color-mix(in srgb, var(--cl-body) 15%, transparent);
+  --cl-card-surface: var(--cl-card-surface-base);
 
-  --cl-switcher-background: #ebeae6;
-  --cl-switcher-icon-background: #f7f6f3;
-  --cl-switcher-icon-background-alt: #212523;
+  --cl-switcher-background: #f1f5f9;
+  --cl-switcher-icon-background: #f8fafc;
+  --cl-switcher-icon-background-alt: #0f172a;
 }
+

@@ -5,6 +5,5 @@ export { default as LinkButton } from './LinkButton';
 export type { LinkButtonIcon } from './LinkButton';
 export { default as Logo } from './Logo';
 export { default as NavLink } from './NavLink';
-export { default as Snow } from './Snow';
 export { default as Spinner } from './Spinner';
 export { default as Title } from './Title';

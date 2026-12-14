@@ -9,9 +9,9 @@
   align-items: center;
   gap: 16px;
   box-shadow: var(--shadow);
+  background: var(--cl-card-surface);
   border: 1px solid color-mix(in srgb, var(--cl-body-text) 8%, transparent);
   border-radius: var(--border-radius-large);
-  @include glass-surface;
   padding: var(--card-padding);
   height: 100%;
   transition:
@@ -59,30 +59,31 @@
 
     width: 100%;
     padding: var(--card-padding) 0;
-    font-family: var(--font-family-secondary);
+    font-family: var(--font-family-base);
+    font-weight: 600;
     line-height: 120%;
 
     color: var(--cl-card-text);
   }
 
   &__description {
-    @include fluid-text(14, 11);
+    @include fluid-text(14, 12);
 
     width: 100%;
-    font-weight: 300;
+    font-weight: 400;
+    color: var(--cl-card-text);
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 4;
     overflow: hidden;
     min-height: calc(3 * 1.45em);
     text-align: justify;
-    color: var(--cl-card-text-alt);
   }
 
   &__role {
-    @include fluid-text(12, 10);
+    @include fluid-text(13, 11);
 
-    font-weight: 300;
+    font-weight: 500;
     width: 100%;
 
     color: var(--cl-accent);
@@ -91,8 +92,9 @@
 
   &__type {
     margin-top: auto;
-    font-size: 12px;
-    color: var(--cl-accent);
+    font-size: 11px;
+    font-weight: 500;
+    color: color-mix(in srgb, var(--cl-card-text) 50%, transparent);
   }
 
   &__badge {
@@ -110,7 +112,6 @@
     letter-spacing: 0.05em;
     text-transform: uppercase;
     backdrop-filter: blur(8px) saturate(1.2);
-    -webkit-backdrop-filter: blur(8px) saturate(1.2);
     box-shadow: 0 4px 14px -4px rgba(0, 0, 0, 0.35);
     transition:
       background-color var(--transition-duration) ease,
@@ -118,43 +119,17 @@
       border-color var(--transition-duration) ease,
       transform var(--transition-duration) ease;
 
-    @include desktop-above {
-      @include hover {
-        transform: translateY(-1px);
-      }
-    }
-
-    @include tablet {
-      top: 12px;
-      left: 12px;
-    }
-
-    @include mobile {
-      top: 10px;
-      left: 10px;
-
-      font-size: 8px;
-    }
+    color: #ffffff;
+    background-color: var(--cl-accent);
+    border: 1px solid var(--cl-accent);
   }
 
   &__badge-dot {
-    @include square(6px);
+    @include square(8px);
     border-radius: 50%;
     background-color: currentColor;
     opacity: 0.95;
     box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 40%, transparent);
-  }
-
-  &__badge--pet {
-    color: var(--cl-card-text-alt);
-    background-color: color-mix(in srgb, var(--cl-card-text-alt) 35%, transparent);
-    border: 1px solid color-mix(in srgb, var(--cl-card-text-alt) 60%, transparent);
-  }
-
-  &__badge--commerce {
-    color: var(--cl-accent);
-    background-color: color-mix(in srgb, var(--cl-accent) 35%, transparent);
-    border: 1px solid color-mix(in srgb, var(--cl-accent) 60%, transparent);
   }
 }
 

@@ -1,5 +1,5 @@
-@import '../../../shared/styles/mixins';
 @import '../../../shared/styles/media';
+@import '../../../shared/styles/mixins';
 
 .projects {
   &__inner {
@@ -20,6 +20,10 @@
     }
   }
 
+  &__list {
+    margin-top: 40px;
+  }
+
   &__slider-wrap {
     display: grid;
     grid-template-columns: 1fr;
@@ -38,8 +42,8 @@
 
   &__tile {
     opacity: 0;
-    animation: project-card-appear var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1)
-      both;
+    animation: project-card-appear var(--transition-duration)
+      cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
 
   &__more {
@@ -48,27 +52,27 @@
     margin-top: 36px;
 
     &-btn {
-      @include fluid-text(16, 14);
-
-      padding: 12px 34px;
-      border: 1px solid var(--cl-accent);
-      border-radius: var(--radius-pill);
-      background-color: transparent;
-      color: var(--cl-body-text);
+      @include fluid-text(14, 12);
       font-family: var(--font-family-secondary);
-      letter-spacing: 0.02em;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: var(--button-height);
+      padding-inline: 26px;
+      border: 1px solid var(--cl-button-border);
+      border-radius: var(--radius-pill);
+      background-color: var(--cl-button-background);
+      color: var(--cl-button-text);
+      letter-spacing: 0.04em;
       cursor: pointer;
       transition:
-        background-color var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1),
-        color var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1),
-        translate var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1),
-        box-shadow var(--transition-duration) cubic-bezier(0.22, 1, 0.36, 1);
+        box-shadow var(--transition-duration) ease,
+        transform var(--transition-duration) ease;
 
       @include hover {
-        background-color: var(--cl-button-background);
-        color: var(--cl-button-text);
-        translate: 0 -2px;
-        box-shadow: 0 12px 22px -14px color-mix(in srgb, var(--cl-accent) 70%, transparent);
+        box-shadow: var(--shadow);
+        transform: translateY(-2px);
       }
     }
   }
@@ -85,3 +89,4 @@
     translate: 0 0;
   }
 }
+
